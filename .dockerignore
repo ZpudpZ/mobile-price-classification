@@ -1,0 +1,50 @@
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+.python-version
+
+# Entornos virtuales
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Notebooks y temporales
+*.ipynb_checkpoints
+*.bak
+*.tmp
+*.temp
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#  Archivos de compilación y dependencias
+__pycache__/
+build/
+dist/
+*.spec
+
+# Otros archivos innecesarios
+*.tar
+*.zip
+*.gz
+*.bz2
